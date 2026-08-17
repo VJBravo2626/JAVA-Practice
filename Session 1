@@ -1,4 +1,4 @@
-code 1
+CODE 1
 class Student {
     String studentId, name, branch;
     Student(String s1, String s2, String s3) {
@@ -19,6 +19,34 @@ public class MyClass {
         Student S1 = new Student("12345", "Aditya", "Computer Science");
         Student S2 = new Student("67890", "Mohan", "Electrical");
         Student S3 = new Student("13579", "Ravi", "Mechanical");
+        S1.display();
+        S2.display();
+        S3.display();
+  }
+}
+
+CODE 2
+class Employee {
+    String empId, empName;
+    int salary;
+    Employee(String s1, String s2, int x) {
+        empId = s1;
+        empName = s2;
+        salary = x;
+    }
+    void display() {
+        System.out.println("EmpID  = " + empId);
+        System.out.println("Name   = " + empName);
+        System.out.println("Branch = " + salary);
+        System.out.println();
+    }
+}
+
+public class MyClass {
+  public static void main(String args[]) {
+        Employee S1 = new Employee("12345", "Aditya", 10000);
+        Employee S2 = new Employee("67890", "Mohan", 20000);
+        Employee S3 = new Employee("13579", "Ravi", 30000);
         S1.display();
         S2.display();
         S3.display();
